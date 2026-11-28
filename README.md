@@ -1,24 +1,27 @@
-<div align="center">
-  <h1>Hi 👋, I'm Joudy Fahad</h1>
-  <h3>Software Engineering Student | UI/UX Enthusiast & Aspiring Web/IoT Developer</h3>
-  <p>Designing intuitive interfaces, building web experiences, and exploring the world of smart hardware ✨</p>
-</div>
+# Hi, I'm Joudi 👋
 
----
+Software Engineering student building my foundations in web development, game development, and physical (hardware) innovations through hands-on learning.
 
-### 👨‍💻 About Me
+### 💻 Programming
+- Java — Data Structures & Algorithms (university coursework)
 
-- 🎓 **Major:** Software Engineering Undergraduate.
-- 💻 **Interests:** UI/UX Design, Web Development, and Hardware / IoT (Internet of Things & Embedded Systems).
-- 🌱 **Currently Learning:** Web Development & UI/UX Design principles and tools.
-- 🎯 **Future Goals:** Building interactive hardware prototypes, smart devices, and sensor-based inventions that bridge software with the physical world.
+### 🛠️ Skills & Tools
+- Git & GitHub
+- Problem Solving
+- Software Requirements & Stakeholder Analysis
+- Self-Directed Learning
 
----
+### 🔭 Exploring
+- Web Development
+- Game Development
+- IoT & Wearable Devices
 
-### 🔗 Connect With Me
+### 💡 Ideas I'm Exploring
+- Smart solutions for Hajj and Umrah pilgrims
+- Environmental and safety monitoring with sensors
 
-<p align="left">
-  <a href="https://x.com/judyy59q?s=11" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-</p>
+I enjoy learning by building, experimenting with new ideas, and documenting my progress along the way.
+
+### 🔗 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/جودي-الصقعوب-8a709a434)
+- [X](https://x.com/judyy59q)
